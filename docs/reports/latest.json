@@ -1,7 +1,7 @@
 {
-  "weekNumber": 52,
+  "weekNumber": 53,
   "weekYear": 2026,
-  "dateRange": "28 ธ.ค.-3 ม.ค. 2569",
+  "dateRange": "4 ม.ค.-10 ม.ค. 2569",
   "totalCases": 47,
   "totalDelta": 8,
   "clusterCount": 2,
@@ -56,5 +56,5 @@
     8,
     8
   ],
-  "generatedAt": "2026-12-21T06:32:26.442Z"
+  "generatedAt": "2026-12-28T07:32:17.298Z"
 }
